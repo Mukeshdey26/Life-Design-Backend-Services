@@ -6,11 +6,10 @@ A Python-based microservice built with FastAPI that tracks user growth activitie
 
 1. Prerequisites
  Python 3.8 or higher
-
-pip (Python package manager)
+ pip (Python package manager)
 
 2. Installation
-Navigate to the project directory and install the required dependencies:
+   Navigate to the project directory and install the required dependencies:
 
 # (Optional) Create a virtual environment
 python -m venv venv
@@ -23,14 +22,14 @@ source venv/bin/activate
 pip install -r requirements.txt
 
 3. Running the Server
-Start the application using Uvicorn:
+   Start the application using Uvicorn:
 
-python main.py
+   python main.py
 
 You should see output indicating the server is running at http://127.0.0.1:8000
 
 📖 API Usage & Testing
-You can interact with the API via the Interactive Documentation (Swagger UI) or using cURL commands.
+ You can interact with the API via the Interactive Documentation (Swagger UI) or using cURL commands.
 
 Option 1: Interactive Documentation (Recommended)
 Open your browser and navigate to: 👉 http://127.0.0.1:8000/docs
