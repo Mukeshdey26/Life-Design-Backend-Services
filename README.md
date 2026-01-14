@@ -6,9 +6,10 @@ A Python-based microservice built with FastAPI that tracks user growth activitie
 
 1. Prerequisites
  Python 3.8 or higher
+
  pip (Python package manager)
 
-2. Installation
+3. Installation
    Navigate to the project directory and install the required dependencies:
 
 # (Optional) Create a virtual environment
